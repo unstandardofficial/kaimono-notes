@@ -268,5 +268,95 @@
     "short_name": "レコルト 豆乳メーカー 全自動 スープメーカー"
    }
   ]
+ },
+ {
+  "slug": "20261129-1937",
+  "date": "2026-11-29T19:37:01+09:00",
+  "theme": "家電",
+  "event": null,
+  "article": {
+   "title": "楽天で売れている家電 3選｜レビューが多い定番から",
+   "intro": "毎日使うものほど、ちょっとした使いやすさの差が気になりますよね。この記事では、楽天市場の家電の売れ筋から、レビュー件数と評価が高いものを3つ選びました。",
+   "items": [
+    {
+     "heading": "リファ ストレートアイロン プロ",
+     "point": "ランキングで15位に入っている商品です。レビュー2,285件が集まっていて、23,000円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "orage RR11 コードレス掃除機",
+     "point": "ランキングで18位に入っている商品です。レビュー3,808件が集まっていて、13,500円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "ふわとろ毛布 電気毛布 掛け敷き モコモコブラン",
+     "point": "ランキングで21位に入っている商品です。レビュー3,863件が集まっていて、12,900円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    }
+   ],
+   "summary": "迷ったら、レビュー件数が多くて評価も高いものから選ぶと失敗しにくいです。価格は変わることがあるので、購入前にショップのページで確認してください。"
+  },
+  "products": [
+   {
+    "code": "mtgec-beauty:3891620108",
+    "name": "リファ ストレートアイロン プロ",
+    "price": 23000,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F3891620108%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F3891620108%2F",
+    "image": "",
+    "shop": "MTG ONLINE",
+    "review_average": 0.0,
+    "review_count": 2285,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 15,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "リファ ストレートアイロン プロ"
+   },
+   {
+    "code": "nanobig:cleaner-cordless-rr11",
+    "name": "orage RR11 コードレス掃除機",
+    "price": 13500,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanobig%2Fcleaner-cordless-rr11%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanobig%2Fcleaner-cordless-rr11%2F",
+    "image": "",
+    "shop": "ナノビッグ楽天市場店",
+    "review_average": 0.0,
+    "review_count": 3808,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 18,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "orage RR11 コードレス掃除機"
+   },
+   {
+    "code": "hitidear:cozywave-g1",
+    "name": "ふわとろ毛布 電気毛布 掛け敷き モコモコブランケット",
+    "price": 12900,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fcozywave-g1%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fcozywave-g1%2F",
+    "image": "",
+    "shop": "Hitidear",
+    "review_average": 0.0,
+    "review_count": 3863,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 21,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "ふわとろ毛布 電気毛布 掛け敷き モコモコブランケット"
+   }
+  ]
  }
 ]
