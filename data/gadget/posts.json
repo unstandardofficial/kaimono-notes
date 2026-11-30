@@ -358,5 +358,95 @@
     "short_name": "ふわとろ毛布 電気毛布 掛け敷き モコモコブランケット"
    }
   ]
+ },
+ {
+  "slug": "20261130-1059",
+  "date": "2026-11-30T10:59:15+09:00",
+  "theme": "家電",
+  "event": null,
+  "article": {
+   "title": "楽天で売れている家電 3選｜レビューが多い定番から",
+   "intro": "「なんとなく」で選びがちなものほど、評判のいいものに替えるだけで暮らしが楽になることがあります。この記事では、楽天市場の家電の売れ筋から、レビュー件数と評価が高いものを3つ選びました。",
+   "items": [
+    {
+     "heading": "空気清浄機 シャープ KC-T50-W",
+     "point": "ランキングで23位に入っている商品です。レビュー4,391件が集まっていて、21,100円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "レコルト スープメーカー 自動調理ポット",
+     "point": "ランキングで24位に入っている商品です。レビュー17,492件が集まっていて、13,200円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "レコルト 自動調理ポット RSY-2",
+     "point": "ランキングで25位に入っている商品です。レビュー9,491件が集まっていて、13,200円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    }
+   ],
+   "summary": "迷ったら、レビュー件数が多くて評価も高いものから選ぶと失敗しにくいです。価格は変わることがあるので、購入前にショップのページで確認してください。"
+  },
+  "products": [
+   {
+    "code": "a-price:4974019102863",
+    "name": "空気清浄機 シャープ KC-T50-W",
+    "price": 21100,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974019102863%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4974019102863%2F",
+    "image": "",
+    "shop": "XPRICE楽天市場",
+    "review_average": 0.0,
+    "review_count": 4391,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 23,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "空気清浄機 シャープ KC-T50-W"
+   },
+   {
+    "code": "hotch-potch:00014257_cooking_pot",
+    "name": "レコルト スープメーカー 自動調理ポット",
+    "price": 13200,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotch-potch%2F00014257_cooking_pot%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotch-potch%2F00014257_cooking_pot%2F",
+    "image": "",
+    "shop": "ホッチポッチ自由が丘",
+    "review_average": 0.0,
+    "review_count": 17492,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 24,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "レコルト スープメーカー 自動調理ポット"
+   },
+   {
+    "code": "plywood:20149238",
+    "name": "レコルト 自動調理ポット RSY-2",
+    "price": 13200,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F20149238%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fplywood%2F20149238%2F",
+    "image": "",
+    "shop": "plywood キッチン",
+    "review_average": 0.0,
+    "review_count": 9491,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 25,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "レコルト 自動調理ポット RSY-2"
+   }
+  ]
  }
 ]
