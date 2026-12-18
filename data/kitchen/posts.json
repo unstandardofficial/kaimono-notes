@@ -268,5 +268,95 @@
     "short_name": "STTOKE ストーク こぼれない タンブラー 保温"
    }
   ]
+ },
+ {
+  "slug": "20261218-1847",
+  "date": "2026-12-18T18:47:19+09:00",
+  "theme": "キッチン用品",
+  "event": null,
+  "article": {
+   "title": "楽天で売れているキッチン用品 3選｜レビューが多い定番から",
+   "intro": "どれを買えばいいか迷ったときは、たくさんの人に選ばれている商品から見るのが近道です。この記事では、楽天市場のキッチン用品の売れ筋から、レビュー件数と評価が高いものを3つ選びました。",
+   "items": [
+    {
+     "heading": "イコイコプレミアム福袋 訳アリキッチン生活雑貨",
+     "point": "ランキングで21位に入っている商品です。レビュー1,556件が集まっていて、2,515円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "ジョージ ジェンセン ダマスク エジプト ティー",
+     "point": "ランキングで22位に入っている商品です。レビュー8,410件が集まっていて、1,900円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    },
+    {
+     "heading": "真空保存容器 ガラス 電動 サラダ 野菜 容器 ",
+     "point": "ランキングで26位に入っている商品です。レビュー32件が集まっていて、2,310円で買えます（2026-11-16時点の価格）。",
+     "who_for": "評判を見てから選びたい人に"
+    }
+   ],
+   "summary": "迷ったら、レビュー件数が多くて評価も高いものから選ぶと失敗しにくいです。価格は変わることがあるので、購入前にショップのページで確認してください。"
+  },
+  "products": [
+   {
+    "code": "minamihorie-market:moe1020",
+    "name": "イコイコプレミアム福袋 訳アリキッチン生活雑貨",
+    "price": 2515,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminamihorie-market%2Fmoe1020%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fminamihorie-market%2Fmoe1020%2F",
+    "image": "",
+    "shop": "南堀江マーケット",
+    "review_average": 0.0,
+    "review_count": 1556,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 21,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "イコイコプレミアム福袋 訳アリキッチン生活雑貨"
+   },
+   {
+    "code": "scope:gj-410400",
+    "name": "ジョージ ジェンセン ダマスク エジプト ティータオル",
+    "price": 1900,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fgj-410400%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fgj-410400%2F",
+    "image": "",
+    "shop": "scope vers",
+    "review_average": 0.0,
+    "review_count": 8410,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 22,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "ジョージ ジェンセン ダマスク エジプト ティータオル"
+   },
+   {
+    "code": "ooble:fresh-series",
+    "name": "真空保存容器 ガラス 電動 サラダ 野菜 容器 ポンプ付き",
+    "price": 2310,
+    "url": "https://hb.afl.rakuten.co.jp/hgc/5989c18f.c1eb5020.5989c190.04bbb755/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fooble%2Ffresh-series%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fooble%2Ffresh-series%2F",
+    "image": "",
+    "shop": "OoBLE（オーブル",
+    "review_average": 0.0,
+    "review_count": 32,
+    "catchcopy": "",
+    "caption": "",
+    "rank": 26,
+    "genre_name": "",
+    "postage_free": false,
+    "point_rate": 1,
+    "extra": {
+     "as_of": "2026-11-16"
+    },
+    "short_name": "真空保存容器 ガラス 電動 サラダ 野菜 容器 ポンプ付き"
+   }
+  ]
  }
 ]
