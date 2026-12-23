@@ -1,10 +1,5 @@
 {
  "daily": {
-  "2026-12-07": {
-   "articles": 0,
-   "x": 0,
-   "threads": 2
-  },
   "2026-12-17": {
    "articles": 0,
    "x": 0,
@@ -29,6 +24,11 @@
    "articles": 0,
    "x": 0,
    "threads": 1
+  },
+  "2026-12-23": {
+   "articles": 0,
+   "x": 0,
+   "threads": 0
   }
  },
  "queue": {
