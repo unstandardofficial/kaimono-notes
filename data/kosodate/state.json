@@ -1,30 +1,5 @@
 {
  "daily": {
-  "2026-12-05": {
-   "articles": 0,
-   "x": 0,
-   "threads": 1
-  },
-  "2026-12-06": {
-   "articles": 0,
-   "x": 0,
-   "threads": 1
-  },
-  "2026-12-10": {
-   "articles": 0,
-   "x": 0,
-   "threads": 1
-  },
-  "2026-12-11": {
-   "articles": 0,
-   "x": 0,
-   "threads": 1
-  },
-  "2026-12-12": {
-   "articles": 0,
-   "x": 0,
-   "threads": 1
-  },
   "2026-12-17": {
    "articles": 0,
    "x": 0,
@@ -34,16 +9,15 @@
    "articles": 0,
    "x": 0,
    "threads": 1
+  },
+  "2026-12-27": {
+   "articles": 0,
+   "x": 0,
+   "threads": 1
   }
  },
  "queue": {
   "x": [],
-  "threads": [
-   {
-    "text": "これ、気になってた人いませんか？\n【PR】",
-    "reply": "地味に助かる定番。パンパース 肌へのいちばん オムツ パンツ(4袋入)は620件のレビュー。8,959円。\nhttps://unstandardofficial.github.io/kaimono-notes/kosodate/posts/20261127-2138.html\nPR",
-    "image": ""
-   }
-  ]
+  "threads": []
  }
 }
